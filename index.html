@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sebastián Valero — Systems &amp; Web Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Sebastián Valero (sebas022.me) — Multiplatform and Web Applications developer in Valencia, Spain. Engineering autonomous AI assistants, multi-platform local-first ecosystems, and production web commerce."
+    />
+    <meta name="theme-color" content="#110F0E" />
+    <link rel="canonical" href="https://sebas022.me/" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sebas022.me/" />
+    <meta property="og:title" content="Sebastián Valero — Systems &amp; Web Engineer" />
+    <meta
+      property="og:description"
+      content="Complete systems across AI orchestration, multi-platform local-first software, and full-stack web commerce. Based in Valencia, Spain."
+    />
+    <meta property="og:image" content="https://sebas022.me/assets/studyflow-plate.jpg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sebastián Valero — Systems &amp; Web Engineer" />
+    <meta
+      name="twitter:description"
+      content="Autonomous AI, five-platform local-first ecosystems, and production web engineering."
+    />
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Design System Styles -->
+    <link rel="stylesheet" href="./styles/tokens.css" />
+    <link rel="stylesheet" href="./styles/base.css" />
+    <link rel="stylesheet" href="./styles/components.css" />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Sebastián Valero",
+        "url": "https://sebas022.me/",
+        "jobTitle": "Multiplatform & Web Applications Developer",
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Valencia, Spain"
+        },
+        "alumniOf": "IES Camp de Morvedre",
+        "sameAs": ["https://github.com/SebasValero22"]
+      }
+    </script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- Sticky Top Rail -->
+    <header class="site-header" id="site-header">
+      <div class="container nav-inner">
+        <a class="brand-mark" href="#top" id="brand-home-link">
+          <span class="brand-name">Sebas Valero</span>
+          <span class="brand-domain">sebas022.me</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a class="nav-link" href="#work" id="nav-work">
+            <span class="nav-idx">01</span>Work
+          </a>
+          <a class="nav-link" href="#architecture" id="nav-architecture">
+            <span class="nav-idx">02</span>Architecture
+          </a>
+          <a class="nav-link" href="#craft" id="nav-craft">
+            <span class="nav-idx">03</span>Craft
+          </a>
+          <a class="nav-link" href="#profile" id="nav-profile">
+            <span class="nav-idx">04</span>Profile
+          </a>
+        </nav>
+
+        <div class="nav-right">
+          <span class="nav-clock" aria-label="Current local time in Valencia, Spain">
+            VLC <strong id="valencia-time">--:--:--</strong>
+          </span>
+
+          <button
+            class="cmd-trigger"
+            type="button"
+            id="cmd-trigger"
+            aria-haspopup="dialog"
+            aria-controls="palette-backdrop"
+            aria-label="Open quick index"
+          >
+            <span>Index</span>
+            <kbd class="cmd-kbd">⌘K</kbd>
+          </button>
+
+          <button
+            class="mobile-menu-btn"
+            type="button"
+            id="mobile-menu-btn"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            aria-label="Toggle navigation menu"
+          >
+            <span class="mobile-menu-icon" aria-hidden="true">
+              <span></span>
+              <span></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <nav class="mobile-drawer-links" aria-label="Mobile navigation">
+        <a class="mobile-drawer-link" href="#work">Work <span>01</span></a>
+        <a class="mobile-drawer-link" href="#architecture">Architecture <span>02</span></a>
+        <a class="mobile-drawer-link" href="#craft">Craft <span>03</span></a>
+        <a class="mobile-drawer-link" href="#profile">Profile <span>04</span></a>
+      </nav>
+      <div class="mobile-drawer-meta">
+        <span>Valencia, Spain</span>
+        <span id="mobile-valencia-time">VLC --:--:--</span>
+      </div>
+    </div>
+
+    <main id="main-content">
+      <!-- Hero -->
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="container">
+          <div class="hero-grid">
+            <div>
+              <p class="hero-kicker">Sebastián Valero · Systems &amp; Web Engineer · Valencia</p>
+              <h1 class="hero-title" id="hero-title">
+                I don&rsquo;t just write code. I engineer complete
+                <em>ecosystems.</em>
+              </h1>
+              <p class="hero-lead">
+                From adaptive AI assistants bridged to local hardware, to five-platform productivity software and
+                encrypted production storefronts — built end-to-end with discipline and restraint.
+              </p>
+              <div class="hero-actions">
+                <a class="btn-primary" href="#work" id="hero-cta-work">Explore Selected Work</a>
+                <a class="btn-ghost-link" href="#architecture" id="hero-cta-arch">Inspect Architecture →</a>
+              </div>
+            </div>
+
+            <!-- System Dossier Ledger -->
+            <aside class="hero-ledger" aria-label="Flagship systems index">
+              <div class="ledger-head">
+                <span>System Dossier</span>
+                <span>03 Flagships</span>
+              </div>
+
+              <button class="ledger-row" type="button" id="ledger-nyra" data-jump-work="nyra">
+                <span class="ledger-idx">01</span>
+                <span class="ledger-body">
+                  <span class="ledger-discipline">AI Systems</span>
+                  <span class="ledger-name">NYRA</span>
+                </span>
+                <span class="ledger-scope">
+                  <span class="ledger-scope-text">Cloud + Local</span>
+                  <span class="ledger-arrow" aria-hidden="true">→</span>
+                </span>
+              </button>
+
+              <button class="ledger-row" type="button" id="ledger-studyflow" data-jump-work="studyflow">
+                <span class="ledger-idx">02</span>
+                <span class="ledger-body">
+                  <span class="ledger-discipline">Multi-Platform</span>
+                  <span class="ledger-name">StudyFlow</span>
+                </span>
+                <span class="ledger-scope">
+                  <span class="ledger-scope-text">5 Targets</span>
+                  <span class="ledger-arrow" aria-hidden="true">→</span>
+                </span>
+              </button>
+
+              <button class="ledger-row" type="button" id="ledger-medusa" data-jump-work="medusa">
+                <span class="ledger-idx">03</span>
+                <span class="ledger-body">
+                  <span class="ledger-discipline">Web Engineering</span>
+                  <span class="ledger-name">Medusa</span>
+                </span>
+                <span class="ledger-scope">
+                  <span class="ledger-scope-text">Live Storefront</span>
+                  <span class="ledger-arrow" aria-hidden="true">→</span>
+                </span>
+              </button>
+            </aside>
+          </div>
+
+          <div class="hero-meta">
+            <div class="hero-meta-cell">
+              <span class="hero-meta-label">Shipped Flagships</span>
+              <span class="hero-meta-value">3 Complete Systems</span>
+            </div>
+            <div class="hero-meta-cell">
+              <span class="hero-meta-label">Deployment Reach</span>
+              <span class="hero-meta-value">Web · Desktop · Linux · Android</span>
+            </div>
+            <div class="hero-meta-cell">
+              <span class="hero-meta-label">Core Languages</span>
+              <span class="hero-meta-value">Java · Python · TypeScript · Rust</span>
+            </div>
+            <div class="hero-meta-cell">
+              <span class="hero-meta-label">Base &amp; Track</span>
+              <span class="hero-meta-value">DAM &amp; DAW · Valencia, ES</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 01: Selected Work -->
+      <section class="section" id="work" aria-labelledby="work-title">
+        <div class="container">
+          <div class="section-heading-row reveal">
+            <div>
+              <p class="eyebrow">01 · Selected Work</p>
+              <h2 class="section-title" id="work-title">
+                Organized by <em>discipline,</em> not repo clutter.
+              </h2>
+            </div>
+            <p class="section-aside">
+              Each plate covers what the system does, how its layers fit together, and the technologies behind it —
+              keeping private source details intentionally out of view.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by discipline">
+            <button
+              class="filter-btn is-active"
+              type="button"
+              id="filter-all"
+              data-filter="all"
+              aria-pressed="true"
+            >
+              All Works <span class="filter-count">03</span>
+            </button>
+            <button
+              class="filter-btn"
+              type="button"
+              id="filter-ai"
+              data-filter="ai"
+              aria-pressed="false"
+            >
+              AI Works <span class="filter-count">01</span>
+            </button>
+            <button
+              class="filter-btn"
+              type="button"
+              id="filter-systems"
+              data-filter="systems"
+              aria-pressed="false"
+            >
+              Multi-Platform <span class="filter-count">01</span>
+            </button>
+            <button
+              class="filter-btn"
+              type="button"
+              id="filter-web"
+              data-filter="web"
+              aria-pressed="false"
+            >
+              Web I&rsquo;ve Made <span class="filter-count">01</span>
+            </button>
+          </div>
+
+          <div class="works-list" id="works-list">
+            <noscript>
+              <p>Enable JavaScript to browse the interactive project plates and architecture explorer.</p>
+            </noscript>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 02: Interactive Architecture Explorer -->
+      <section class="section" id="architecture" aria-labelledby="arch-title">
+        <div class="container">
+          <div class="section-heading-row reveal">
+            <div>
+              <p class="eyebrow">02 · Interactive Architecture Explorer</p>
+              <h2 class="section-title" id="arch-title">
+                Trace how each system <em>moves.</em>
+              </h2>
+            </div>
+            <p class="section-aside">
+              Select any node to inspect its role and neighboring dependencies, or step through a conceptual request
+              lifecycle across the entire stack.
+            </p>
+          </div>
+
+          <div class="arch-shell reveal">
+            <div class="arch-toolbar">
+              <div class="arch-tabs" role="tablist" aria-label="Select system architecture">
+                <button
+                  class="arch-tab"
+                  type="button"
+                  role="tab"
+                  id="arch-tab-nyra"
+                  data-system="nyra"
+                  aria-selected="true"
+                  aria-controls="arch-workspace"
+                >
+                  <span class="arch-tab-idx">01</span>NYRA — Hybrid AI
+                </button>
+                <button
+                  class="arch-tab"
+                  type="button"
+                  role="tab"
+                  id="arch-tab-studyflow"
+                  data-system="studyflow"
+                  aria-selected="false"
+                  aria-controls="arch-workspace"
+                >
+                  <span class="arch-tab-idx">02</span>StudyFlow — 5-Platform OS
+                </button>
+                <button
+                  class="arch-tab"
+                  type="button"
+                  role="tab"
+                  id="arch-tab-medusa"
+                  data-system="medusa"
+                  aria-selected="false"
+                  aria-controls="arch-workspace"
+                >
+                  <span class="arch-tab-idx">03</span>Medusa — Commerce Platform
+                </button>
+              </div>
+
+              <div class="arch-controls">
+                <button
+                  class="arch-ctrl-btn"
+                  type="button"
+                  id="arch-trace-btn"
+                  aria-pressed="false"
+                >
+                  Trace Request Flow
+                </button>
+                <button class="arch-ctrl-btn arch-ctrl-reset" type="button" id="arch-reset-btn">
+                  Reset
+                </button>
+              </div>
+            </div>
+
+            <div class="arch-workspace" id="arch-workspace" role="tabpanel">
+              <div class="arch-canvas-col">
+                <div class="arch-canvas-caption">
+                  <span id="arch-canvas-caption">Conceptual runtime topology</span>
+                </div>
+
+                <!-- Desktop Interactive Schematic -->
+                <div class="arch-canvas" id="arch-canvas">
+                  <svg
+                    class="arch-svg"
+                    id="arch-svg"
+                    viewBox="0 0 1000 560"
+                    preserveAspectRatio="xMidYMid meet"
+                    aria-hidden="true"
+                  ></svg>
+                  <div class="arch-nodes-layer" id="arch-nodes-layer"></div>
+                </div>
+
+                <!-- Mobile Stacked Flow -->
+                <div class="arch-mobile-flow" id="arch-mobile-flow"></div>
+
+                <div class="arch-canvas-legend" aria-hidden="true">
+                  <span class="legend-item">
+                    <span class="legend-swatch is-accent"></span>Active / Traced Path
+                  </span>
+                  <span class="legend-item">
+                    <span class="legend-swatch"></span>Connected Layer
+                  </span>
+                  <span class="legend-item">Click any node to inspect</span>
+                </div>
+              </div>
+
+              <!-- Live Node Inspector -->
+              <aside class="arch-inspector" aria-live="polite" aria-label="Selected architecture node details">
+                <div>
+                  <div class="inspector-top">
+                    <span class="inspector-badge" id="inspector-badge">Layer</span>
+                    <span class="inspector-step" id="inspector-step" hidden>Step 1</span>
+                  </div>
+                  <h3 class="inspector-title" id="inspector-title">Select a node</h3>
+                  <p class="inspector-summary" id="inspector-summary"></p>
+                  <p class="inspector-trace-note" id="inspector-trace-note" hidden></p>
+
+                  <div class="inspector-group">
+                    <span class="inspector-group-label">Technologies &amp; Capabilities</span>
+                    <div class="stack-row" id="inspector-tech" style="margin-top: 0"></div>
+                  </div>
+
+                  <div class="inspector-group">
+                    <span class="inspector-group-label">Connected Nodes</span>
+                    <div class="inspector-links" id="inspector-links"></div>
+                  </div>
+                </div>
+
+                <p class="inspector-footer" id="inspector-footer"></p>
+              </aside>
+            </div>
+
+            <div class="arch-privacy-note">
+              High-level architectural schematic &mdash; proprietary implementation details, internal endpoints, and
+              private source code are intentionally omitted.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 03: Engineering Craft & Evolution -->
+      <section class="section" id="craft" aria-labelledby="craft-title">
+        <div class="container">
+          <div class="section-heading-row reveal">
+            <div>
+              <p class="eyebrow">03 · Engineering Craft</p>
+              <h2 class="section-title" id="craft-title">
+                Tools tied to systems <em>actually shipped.</em>
+              </h2>
+            </div>
+            <p class="section-aside">
+              No decorative icon grids or unverified buzzwords. Every capability below directly powers production
+              work or daily-driver architecture.
+            </p>
+          </div>
+
+          <div class="craft-matrix" id="craft-matrix"></div>
+
+          <div class="trajectory">
+            <p class="trajectory-label">Build Trajectory · Evolution Across Systems</p>
+            <div class="trajectory-rail" id="trajectory-rail"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Section 04: Profile & Contact Footer -->
+    <footer class="profile-footer" id="profile" aria-labelledby="profile-title">
+      <div class="container">
+        <div class="footer-grid reveal">
+          <div>
+            <p class="eyebrow">04 · Profile</p>
+            <h2 class="footer-heading" id="profile-title" style="margin-top: 0.9rem">
+              Building software that holds up <em>in practice.</em>
+            </h2>
+            <p class="footer-bio">
+              I&rsquo;m Sebastián Valero &mdash; a Multiplatform (DAM) and Web Applications (DAW) developer based in
+              Valencia, Spain, studying at IES Camp de Morvedre. I care about clean boundaries, offline reliability,
+              security fundamentals, and interfaces that stay calm under pressure.
+            </p>
+            <p class="footer-privacy">
+              Selected repositories are kept private. Architecture walkthroughs and live demonstrations are available
+              on request.
+            </p>
+          </div>
+
+          <div class="footer-links-panel" aria-label="Links and actions">
+            <a
+              class="footer-link-row"
+              href="https://github.com/SebasValero22"
+              target="_blank"
+              rel="noopener noreferrer"
+              id="footer-github-link"
+            >
+              <span>
+                <span class="footer-link-meta">Code &amp; Public Profile</span>
+                <span class="footer-link-label">GitHub (@SebasValero22)</span>
+              </span>
+              <span class="footer-link-icon" aria-hidden="true">↗</span>
+            </a>
+
+            <a
+              class="footer-link-row"
+              href="https://medusa-medusa10.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              id="footer-medusa-link"
+            >
+              <span>
+                <span class="footer-link-meta">Live Web Project</span>
+                <span class="footer-link-label">Medusa Storefront</span>
+              </span>
+              <span class="footer-link-icon" aria-hidden="true">↗</span>
+            </a>
+
+            <button class="footer-link-row" type="button" id="copy-domain-btn">
+              <span>
+                <span class="footer-link-meta">Custom Domain</span>
+                <span class="footer-link-label">sebas022.me</span>
+              </span>
+              <span class="footer-link-icon" id="copy-domain-status">Copy</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="colophon">
+          <span>&copy; 2026 Sebastián Valero &middot; Valencia, Spain</span>
+          <button
+            type="button"
+            class="btn-ghost-link"
+            id="footer-cmd-trigger"
+            style="padding-block: 0.1rem; font-size: 0.6875rem"
+          >
+            Press / or ⌘K for Quick Index
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Quick Index / Command Palette -->
+    <div
+      class="palette-backdrop"
+      id="palette-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="palette-input-label"
+      hidden
+    >
+      <div class="palette-dialog">
+        <div class="palette-input-wrap">
+          <span class="palette-prompt" aria-hidden="true">&gt;_</span>
+          <label class="sr-only" id="palette-input-label" for="palette-input">Search sections and actions</label>
+          <input
+            class="palette-input"
+            id="palette-input"
+            type="text"
+            placeholder="Jump to a section, architecture map, or action..."
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <span class="palette-esc">ESC</span>
+        </div>
+        <div class="palette-list" id="palette-list" role="listbox"></div>
+        <div class="palette-footer">
+          <span>↑↓ Navigate &middot; ↵ Select</span>
+          <span>sebas022.me Index</span>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./scripts/main.js"></script>
+  </body>
+</html>
